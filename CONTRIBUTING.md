@@ -4,7 +4,7 @@ Thanks for helping! Bug reports, ideas, translations of wording, templates and c
 
 ## Reporting bugs and ideas
 
-Open an [issue](https://github.com/XOWN3RRX/ContextMenuManager/issues) using the templates. For bugs, include your Windows version (Win+R → `winver`), what you did, what you expected, and a screenshot if it helps. Please don't paste personal paths or data you'd rather keep private.
+Open an [issue](https://github.com/lorikcucu/ContextMenuManager/issues) using the templates. For bugs, include your Windows version (Win+R → `winver`), what you did, what you expected, and a screenshot if it helps. Please don't paste personal paths or data you'd rather keep private.
 
 For security problems, follow [SECURITY.md](SECURITY.md) instead of opening a public issue.
 

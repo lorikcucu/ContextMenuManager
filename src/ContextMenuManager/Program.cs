@@ -5,7 +5,7 @@ namespace ContextMenuManager;
 
 internal static class Program
 {
-    public const string RepositoryUrl = "https://github.com/XOWN3RRX/ContextMenuManager";
+    public const string RepositoryUrl = "https://github.com/lorikcucu/ContextMenuManager";
 
     private static Icon? s_appIcon;
 
