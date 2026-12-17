@@ -31,7 +31,7 @@ Free, open source and private: no ads, no tracking, no internet access, and no a
 
 ## Getting started
 
-1. Download the latest release from the [Releases page](https://github.com/XOWN3RRX/ContextMenuManager/releases) and unzip it anywhere. There is no installer.
+1. Download the latest release from the [Releases page](https://github.com/lorikcucu/ContextMenuManager/releases) and unzip it anywhere. There is no installer.
 2. Run `ContextMenuManager.exe`.
 3. Click **Templates** and add, for example, *Open Command Prompt here*, or click **New entry** to make your own.
 4. Try it in the live preview, then right-click your real desktop.
